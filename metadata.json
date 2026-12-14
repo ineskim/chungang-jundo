@@ -1,0 +1,6 @@
+{
+  "name": "중앙교회 전도회주일 순서지",
+  "description": "제목과 예배 순서 틀은 유지하고 내용을 직접 채워 인쇄하거나 PDF로 저장할 수 있는 2페이지 전도회주일 예배 순서지 편집기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
